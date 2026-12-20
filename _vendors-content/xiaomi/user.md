@@ -1,4 +1,4 @@
----
+adb shell /data/app/~~9A9wJHSRd-SEZX0Oi7UwLw==/moe.shizuku.privileged.api-RRockV536J9n1_zkegcLtA==/lib/arm64/libshizuku.so---
 manufacturer: 
     - xiaomi
 
